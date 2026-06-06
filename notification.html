@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Notification</title>
+</head>
+<body>
+    <h2>Check Notification</h2>
+    <form action="fetch_notification.php" method="POST">
+        <label>Notification ID:</label>
+        <input type="number" name="notification_id" required>
+        <br>
+        <label>Role:</label>
+        <select name="role" required>
+            <option value="student">Student</option>
+            <option value="teacher">Teacher</option>
+            <option value="parent">Parent</option>
+        </select>
+        <br>
+        <button type="submit">Check Notification</button>
+    </form>
+</body>
+</html>
